@@ -1,27 +1,22 @@
 {
   "value": {
-    "model": "RandomForest",
+    "model": "Lasso",
     "ticker": "AAPL",
     "target": "log_return",
     "target_horizon_days": 252,
     "coefficients": {
-      "trade_openness": 0.0,
-      "trade_openness__sq": 0.0
+      "industrial_production": 0.0,
+      "industrial_production__sq": 0.0
     },
-    "intercept": 0.0,
-    "r2": 0.7318397103797467,
-    "cv_r2": -2.2571741312270723,
-    "n_obs": 1695,
+    "intercept": 0.2272234977337598,
+    "r2": 0.0,
+    "cv_r2": -1.272891340916907,
+    "n_obs": 2702,
     "feature_importance": {
-      "trade_openness": 1.0,
-      "trade_openness__sq": 0.0
+      "industrial_production": 0.0,
+      "industrial_production__sq": 0.0
     },
     "source_importance": [
-      {
-        "source": "worldbank",
-        "importance": 1.0,
-        "share": 1.0
-      },
       {
         "source": "yfinance",
         "importance": 0.0,
@@ -29,6 +24,11 @@
       },
       {
         "source": "fred",
+        "importance": 0.0,
+        "share": 0.0
+      },
+      {
+        "source": "worldbank",
         "importance": 0.0,
         "share": 0.0
       }
@@ -183,186 +183,186 @@
     "lag_selection": {
       "selected_macro_lag_days": 0,
       "candidate_cv_r2": {
-        "0": -59.42879397851847,
-        "15": -59.42879397851847,
-        "30": -59.42879397851847,
-        "45": -59.42879397851847
+        "0": -246.55819166653924,
+        "15": -246.55819166653924,
+        "30": -246.55819166653924,
+        "45": -246.55819166653924
       }
     },
     "feature_subset_search": {
       "status": "ok",
       "evaluated_subsets": 76,
       "selected_subset": [
-        "trade_openness"
+        "industrial_production"
       ],
-      "best_cv_r2": -3.030342913744767,
+      "best_cv_r2": -1.422658620477955,
       "top_subsets": [
         {
           "subset": [
-            "trade_openness"
+            "industrial_production"
           ],
-          "cv_r2": -3.030342913744767,
+          "cv_r2": -1.422658620477955,
           "n_features": 1
         },
         {
           "subset": [
-            "inflation_wb"
-          ],
-          "cv_r2": -3.410904729064059,
-          "n_features": 1
-        },
-        {
-          "subset": [
-            "fed_funds_rate",
+            "energy_index",
             "vix_index"
           ],
-          "cv_r2": -3.501370131932711,
+          "cv_r2": -1.4943411603208054,
           "n_features": 2
         },
         {
           "subset": [
-            "fed_funds_rate",
+            "inflation"
+          ],
+          "cv_r2": -1.572934200369013,
+          "n_features": 1
+        },
+        {
+          "subset": [
+            "energy_index",
+            "unemployment_rate"
+          ],
+          "cv_r2": -1.7570578650042343,
+          "n_features": 2
+        },
+        {
+          "subset": [
+            "unemployment_rate"
+          ],
+          "cv_r2": -1.7618945273417144,
+          "n_features": 1
+        },
+        {
+          "subset": [
+            "us10y_treasury_yield",
+            "energy_index",
+            "industrial_production"
+          ],
+          "cv_r2": -1.8562473735796943,
+          "n_features": 3
+        },
+        {
+          "subset": [
+            "inflation",
+            "energy_index"
+          ],
+          "cv_r2": -1.8671303424781918,
+          "n_features": 2
+        },
+        {
+          "subset": [
+            "energy_index",
+            "unemployment_rate",
+            "industrial_production"
+          ],
+          "cv_r2": -1.9754176360981657,
+          "n_features": 3
+        },
+        {
+          "subset": [
+            "inflation",
+            "unemployment_rate"
+          ],
+          "cv_r2": -2.1089501726280733,
+          "n_features": 2
+        },
+        {
+          "subset": [
+            "inflation",
             "us10y_treasury_yield",
             "industrial_production"
           ],
-          "cv_r2": -3.594269915910787,
+          "cv_r2": -2.1698881313265383,
           "n_features": 3
         },
         {
           "subset": [
             "fed_funds_rate",
-            "us10y_treasury_yield"
-          ],
-          "cv_r2": -3.599805945822152,
-          "n_features": 2
-        },
-        {
-          "subset": [
-            "us10y_treasury_yield"
-          ],
-          "cv_r2": -3.614305220413835,
-          "n_features": 1
-        },
-        {
-          "subset": [
-            "energy_index",
-            "us10y_treasury_yield"
-          ],
-          "cv_r2": -3.616316733792292,
-          "n_features": 2
-        },
-        {
-          "subset": [
-            "industrial_production"
-          ],
-          "cv_r2": -3.6970889708764987,
-          "n_features": 1
-        },
-        {
-          "subset": [
-            "inflation",
-            "fed_funds_rate",
-            "industrial_production"
-          ],
-          "cv_r2": -3.724677161365684,
-          "n_features": 3
-        },
-        {
-          "subset": [
-            "gdp_growth",
-            "fed_funds_rate"
-          ],
-          "cv_r2": -3.8772319408036124,
-          "n_features": 2
-        },
-        {
-          "subset": [
-            "gdp_growth"
-          ],
-          "cv_r2": -4.0071021499549,
-          "n_features": 1
-        },
-        {
-          "subset": [
-            "trade_openness",
-            "energy_usage",
-            "unemployment_wb",
-            "inflation",
-            "fed_funds_rate",
-            "us10y_treasury_yield"
-          ],
-          "cv_r2": -4.011488849510945,
-          "n_features": 6
-        },
-        {
-          "subset": [
-            "trade_openness",
-            "energy_usage",
-            "gdp_growth",
-            "inflation",
-            "fed_funds_rate",
-            "energy_index",
-            "industrial_production",
+            "inflation_wb",
             "vix_index"
           ],
-          "cv_r2": -4.023830265045122,
-          "n_features": 8
+          "cv_r2": -2.5640214197708047,
+          "n_features": 3
         },
         {
           "subset": [
-            "inflation_wb",
-            "fed_funds_rate"
+            "fed_funds_rate",
+            "energy_index",
+            "unemployment_rate",
+            "inflation_wb"
           ],
-          "cv_r2": -4.042065571534699,
+          "cv_r2": -2.868078067493677,
+          "n_features": 4
+        },
+        {
+          "subset": [
+            "trade_openness",
+            "unemployment_rate"
+          ],
+          "cv_r2": -2.932601408615224,
           "n_features": 2
         },
         {
           "subset": [
-            "gdp_growth",
-            "us10y_treasury_yield"
+            "trade_openness",
+            "vix_index"
           ],
-          "cv_r2": -4.087644176267689,
+          "cv_r2": -2.9562720416802266,
           "n_features": 2
+        },
+        {
+          "subset": [
+            "unemployment_wb",
+            "fed_funds_rate",
+            "us10y_treasury_yield",
+            "energy_index",
+            "unemployment_rate",
+            "inflation_wb"
+          ],
+          "cv_r2": -2.969687224200932,
+          "n_features": 6
         }
       ]
     },
     "candidate_scores": [
       {
-        "model": "RandomForest",
-        "cv_r2": -2.2571741312270723,
-        "tuning": {
-          "method": "grid_search",
-          "best_params": {
-            "model__max_depth": 5,
-            "model__min_samples_leaf": 4,
-            "model__n_estimators": 200
-          }
-        }
-      },
-      {
         "model": "Lasso",
-        "cv_r2": -2.3759623873664246,
+        "cv_r2": -1.272891340916907,
         "tuning": {
           "method": "grid_search",
           "best_params": {
-            "model__alpha": 0.05
+            "model__alpha": 0.1
           }
         }
       },
       {
         "model": "ElasticNet",
-        "cv_r2": -2.397403247824908,
+        "cv_r2": -1.272891340916907,
         "tuning": {
           "method": "grid_search",
           "best_params": {
             "model__alpha": 0.1,
-            "model__l1_ratio": 0.5
+            "model__l1_ratio": 0.8
+          }
+        }
+      },
+      {
+        "model": "RandomForest",
+        "cv_r2": -1.9014936814649874,
+        "tuning": {
+          "method": "grid_search",
+          "best_params": {
+            "model__max_depth": 3,
+            "model__min_samples_leaf": 8,
+            "model__n_estimators": 100
           }
         }
       },
       {
         "model": "Ridge",
-        "cv_r2": -3.223743456489551,
+        "cv_r2": -32.85130408810641,
         "tuning": {
           "method": "grid_search",
           "best_params": {
@@ -372,7 +372,7 @@
       },
       {
         "model": "Linear",
-        "cv_r2": -22.254554201689082,
+        "cv_r2": -33.808686798948145,
         "tuning": {
           "method": "fixed_params",
           "best_params": {}
@@ -382,47 +382,45 @@
     "tuning": {
       "method": "grid_search",
       "best_params": {
-        "model__max_depth": 5,
-        "model__min_samples_leaf": 4,
-        "model__n_estimators": 200
+        "model__alpha": 0.1
       }
     },
     "data_inspection": {
       "missing_values_before": {
-        "rows_before_dropna": 1695,
+        "rows_before_dropna": 2702,
         "target_missing": 0,
         "feature_missing": {
-          "trade_openness": 0
+          "industrial_production": 0
         }
       },
       "missing_values_after": {
         "target_missing": 0,
         "feature_missing_after_impute": 0
       },
-      "outliers_winsorized": 34
+      "outliers_winsorized": 21
     },
     "feature_engineering": {
       "base_factor_count": 1,
       "engineered_feature_count": 1,
       "retained_feature_count": 2,
       "retained_features": [
-        "trade_openness",
-        "trade_openness__sq"
+        "industrial_production",
+        "industrial_production__sq"
       ]
     },
     "multicollinearity": {
       "dropped_features": [],
-      "max_vif": 1.8413672195300468,
+      "max_vif": 2.7937541819849874,
       "vif": {
-        "trade_openness": 1.8413672195300468,
-        "trade_openness__sq": 1.8413672195300284
+        "industrial_production": 2.7937541819849874,
+        "industrial_production__sq": 2.793754181984986
       }
     },
     "validation": {
       "scheme": "time_series_split",
       "splits": 5,
       "cv_metric": "r2",
-      "mae_in_sample": 0.08285250082816276
+      "mae_in_sample": 0.17635705051128242
     }
   }
 }
