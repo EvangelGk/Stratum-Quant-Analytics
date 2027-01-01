@@ -8,9 +8,9 @@
       "industrial_production": 0.0,
       "industrial_production__sq": 0.0
     },
-    "intercept": 0.22717173874186053,
+    "intercept": 0.22717173813531738,
     "r2": 0.0,
-    "cv_r2": -1.4125023101167762,
+    "cv_r2": -1.4125021805010067,
     "n_obs": 2719,
     "feature_importance": {
       "industrial_production": 0.0,
@@ -183,10 +183,10 @@
     "lag_selection": {
       "selected_macro_lag_days": 0,
       "candidate_cv_r2": {
-        "0": -2799.6020423171644,
-        "15": -2799.6020423171644,
-        "30": -2799.6020423171644,
-        "45": -2799.6020423171644
+        "0": -2851.0087234265147,
+        "15": -2851.0087234265147,
+        "30": -2851.0087234265147,
+        "45": -2851.0087234265147
       }
     },
     "feature_subset_search": {
@@ -195,13 +195,13 @@
       "selected_subset": [
         "industrial_production"
       ],
-      "best_cv_r2": -1.5822468865554746,
+      "best_cv_r2": -1.5822468019102303,
       "top_subsets": [
         {
           "subset": [
             "industrial_production"
           ],
-          "cv_r2": -1.5822468865554746,
+          "cv_r2": -1.5822468019102303,
           "n_features": 1
         },
         {
@@ -209,14 +209,14 @@
             "energy_index",
             "close"
           ],
-          "cv_r2": -1.6152870054563764,
+          "cv_r2": -1.615286970528583,
           "n_features": 2
         },
         {
           "subset": [
             "inflation"
           ],
-          "cv_r2": -1.6920469510918852,
+          "cv_r2": -1.6920468779142925,
           "n_features": 1
         },
         {
@@ -224,7 +224,7 @@
             "energy_index",
             "industrial_production"
           ],
-          "cv_r2": -1.941020458951965,
+          "cv_r2": -1.94102055916474,
           "n_features": 2
         },
         {
@@ -232,7 +232,7 @@
             "inflation",
             "energy_index"
           ],
-          "cv_r2": -1.9905091029013757,
+          "cv_r2": -1.9905091409937519,
           "n_features": 2
         },
         {
@@ -240,7 +240,7 @@
             "inflation",
             "industrial_production"
           ],
-          "cv_r2": -2.059219249859439,
+          "cv_r2": -2.059219263882631,
           "n_features": 2
         },
         {
@@ -248,7 +248,7 @@
             "unemployment_rate",
             "close"
           ],
-          "cv_r2": -2.2780956258871363,
+          "cv_r2": -2.278094371044345,
           "n_features": 2
         },
         {
@@ -256,7 +256,7 @@
             "unemployment_rate",
             "industrial_production"
           ],
-          "cv_r2": -2.3107990447113136,
+          "cv_r2": -2.3107979148148923,
           "n_features": 2
         },
         {
@@ -266,7 +266,7 @@
             "industrial_production",
             "close"
           ],
-          "cv_r2": -2.4910413791081956,
+          "cv_r2": -2.539366229709118,
           "n_features": 4
         },
         {
@@ -275,7 +275,7 @@
             "unemployment_rate",
             "industrial_production"
           ],
-          "cv_r2": -2.5815703578079483,
+          "cv_r2": -2.5675158980794075,
           "n_features": 3
         },
         {
@@ -286,14 +286,14 @@
             "inflation_wb",
             "close"
           ],
-          "cv_r2": -2.5885871174647246,
+          "cv_r2": -2.588587906695035,
           "n_features": 5
         },
         {
           "subset": [
             "inflation_wb"
           ],
-          "cv_r2": -2.7442858493566864,
+          "cv_r2": -2.74428629727081,
           "n_features": 1
         },
         {
@@ -302,7 +302,7 @@
             "industrial_production",
             "inflation_wb"
           ],
-          "cv_r2": -2.7965328276292247,
+          "cv_r2": -2.7965332276834527,
           "n_features": 3
         },
         {
@@ -311,7 +311,7 @@
             "industrial_production",
             "inflation_wb"
           ],
-          "cv_r2": -2.875409525588114,
+          "cv_r2": -2.8754109209746845,
           "n_features": 3
         },
         {
@@ -320,7 +320,7 @@
             "energy_index",
             "inflation_wb"
           ],
-          "cv_r2": -2.8967587088017783,
+          "cv_r2": -2.965525921543538,
           "n_features": 3
         }
       ]
@@ -328,7 +328,7 @@
     "candidate_scores": [
       {
         "model": "Lasso",
-        "cv_r2": -1.4125023101167762,
+        "cv_r2": -1.4125021805010067,
         "tuning": {
           "method": "grid_search",
           "best_params": {
@@ -338,7 +338,7 @@
       },
       {
         "model": "ElasticNet",
-        "cv_r2": -1.4125023101167762,
+        "cv_r2": -1.4125021805010067,
         "tuning": {
           "method": "grid_search",
           "best_params": {
@@ -349,7 +349,7 @@
       },
       {
         "model": "RandomForest",
-        "cv_r2": -2.1742319354646003,
+        "cv_r2": -2.167653687385027,
         "tuning": {
           "method": "grid_search",
           "best_params": {
@@ -361,7 +361,7 @@
       },
       {
         "model": "Ridge",
-        "cv_r2": -53.949796315456396,
+        "cv_r2": -53.94976135900439,
         "tuning": {
           "method": "grid_search",
           "best_params": {
@@ -371,7 +371,7 @@
       },
       {
         "model": "Linear",
-        "cv_r2": -55.52556992886504,
+        "cv_r2": -55.52553397312747,
         "tuning": {
           "method": "fixed_params",
           "best_params": {}
@@ -419,7 +419,7 @@
       "scheme": "time_series_split",
       "splits": 5,
       "cv_metric": "r2",
-      "mae_in_sample": 0.175401990838505
+      "mae_in_sample": 0.1754019964099539
     }
   }
 }
